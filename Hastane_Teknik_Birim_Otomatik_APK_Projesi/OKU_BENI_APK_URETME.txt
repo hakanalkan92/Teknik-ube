@@ -1,0 +1,13 @@
+HASTANE TEKNİK BİRİM YÖNETİM SİSTEMİ - OTOMATİK .APK ÜRETME PAKETİ
+====================================================================
+Bu paket hiçbir ücretli site veya Android Studio kurulumu gerektirmeden
+GitHub üzerinden 2 dakikada gerçek .APK dosyası üretmeniz için hazırlanmıştır.
+
+ADIMLAR:
+1. Bu ZIP dosyasını bir klasöre çıkartın.
+2. https://github.com/new adresine girip ücretsiz yeni bir repo oluşturun.
+3. "uploading an existing file" linkine tıklayıp klasördeki tüm dosyaları
+   (.github klasörü dahil) yükleyin ve "Commit changes" butonuna basın.
+4. Üst menüden "Actions" sekmesine girin.
+5. İşlem tamamlandığında (yaklaşık 2 dk) en alttaki "Artifacts" bölümünden
+   "Teknik-Birim-Pro-APK" dosyasına tıklayarak .apk dosyanızı indirin!

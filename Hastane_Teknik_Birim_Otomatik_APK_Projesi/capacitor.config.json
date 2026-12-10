@@ -1,0 +1,9 @@
+{
+  "appId": "tr.gov.hastane.teknikbirim",
+  "appName": "Teknik Birim Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
